@@ -1,0 +1,5 @@
+tag,rack,start_u,units,watts
+DEMO-SRV-01,R01,1,2,650
+DEMO-SRV-02,R01,3,2,700
+DEMO-SW-01,R01,42,1,120
+DEMO-SRV-03,R02,1,4,900
